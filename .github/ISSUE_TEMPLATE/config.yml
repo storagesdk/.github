@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/storagesdk/storagesdk/security/advisories/new
+    about: Please report security issues via a private security advisory, not a public issue. See SECURITY.md for details.
+  - name: Question or discussion
+    url: https://github.com/storagesdk/storagesdk/discussions
+    about: Open-ended questions, design discussions, and "how do I do X" belong in Discussions, not Issues.
