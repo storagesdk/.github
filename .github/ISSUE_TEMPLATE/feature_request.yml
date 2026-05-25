@@ -1,0 +1,59 @@
+name: Feature request
+description: Suggest a new feature, adapter, or API change.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before filing, please check [`docs/RFC.md`](https://github.com/storagesdk/storagesdk/blob/main/docs/RFC.md) for the design intent and [`AGENTS.md`](https://github.com/storagesdk/storagesdk/blob/main/AGENTS.md) for locked design decisions — some choices (no Result type, no bucket vocabulary, ESM-only, etc.) are explicitly off the table.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+      description: Describe the use case — what you're trying to do, what's blocking you today, and how often this comes up.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed API or behavior
+      description: A concrete sketch is worth a thousand abstract requests. Show what the call site would look like.
+      render: ts
+      placeholder: |
+        await storage.upload('key', body, { newOption: 'value' });
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: What would you do today without this feature? Any workarounds?
+    validations:
+      required: false
+
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Scope
+      multiple: true
+      options:
+        - core (Storage / Adapter contract / types)
+        - adapter — fs
+        - adapter — s3
+        - adapter — tigris
+        - new adapter
+        - docs / examples
+        - tooling / CI
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: Links to prior art in other SDKs, related issues, screenshots, etc.
+    validations:
+      required: false
